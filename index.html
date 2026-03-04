@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>James Dash</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=Rubik:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <header>
+        <h1>James Dash</h1>
+        <p>Tap, click, or press space to jump. Stay in rhythm and clear the court.</p>
+      </header>
+
+      <section class="hud">
+        <div class="pill">Score: <span id="score">0</span></div>
+        <div class="pill">Best: <span id="best">0</span></div>
+        <div class="pill">World Record: <span id="worldRecord">0</span></div>
+        <div class="pill">Speed: <span id="speed">1.0x</span></div>
+        <div class="pill">Level: <span id="level">1</span></div>
+      </section>
+
+      <section class="factor" id="factor">Factor: Warmup Court - Balanced intro rhythm.</section>
+
+      <section class="entry-progress hidden" id="entryProgress">
+        <div class="entry-head">
+          <span id="entryLabel">Entering Level 1</span>
+          <span id="entryPercent">0%</span>
+        </div>
+        <div class="entry-track">
+          <div class="entry-fill" id="entryFill"></div>
+        </div>
+      </section>
+
+      <canvas id="game" width="960" height="420" aria-label="James Dash game canvas"></canvas>
+
+      <section class="controls">
+        <button id="restart" type="button">Restart Game</button>
+        <button id="musicToggle" type="button">Music: On</button>
+        <button id="levelSelectOpen" type="button">Level Select</button>
+        <button id="homeScreen" type="button">Home Screen</button>
+        <button id="skinCycle" class="hidden" type="button">Skin: Classic</button>
+      </section>
+
+      <section class="level-select" id="levelSelectScreen">
+        <div class="level-card">
+          <h2>Game Setup</h2>
+          <div class="select-panels">
+            <div class="setup-panel">
+              <h3>Select Sport</h3>
+              <p id="sportPreview">Sport: Basketball</p>
+              <div class="sport-grid" id="sportGrid"></div>
+            </div>
+            <div class="setup-panel">
+              <h3>Select Level</h3>
+              <p id="levelPreview">Level 1: Warmup Court - Balanced intro rhythm.</p>
+              <div class="level-grid" id="levelGrid"></div>
+              <button id="startSelectedLevel" type="button">Start Selected Level</button>
+            </div>
+          </div>
+          <button id="creatorUnlock" class="creator-link" type="button">made by James Parham</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
